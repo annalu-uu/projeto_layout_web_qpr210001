@@ -14,3 +14,14 @@ h3{
 
 
 }
+ label {
+    display:block;
+    padding: 5px 0px;
+
+ }
+
+ input{
+    display:block;
+    margin: 10px 0px;
+
+ }
